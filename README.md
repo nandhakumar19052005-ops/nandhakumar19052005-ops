@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=210&section=header&text=Nandhakumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Projects%20%7C%20Learning%20by%20Building&descAlignY=60&descSize=17"
+    src="https://capsule-render.vercel.app/api?type=rect&color=0:120A0A,55:35151D,100:8F3146&height=230&section=header&text=Nandhakumar&fontSize=54&fontColor=FFF1DF&animation=fadeIn&fontAlignY=40&desc=WEB%20DEVELOPER%20%20%C2%B7%20%20BUILDING%20PRACTICAL%20WEB%20EXPERIENCES&descAlignY=66&descSize=16"
     alt="Nandhakumar profile banner"
     width="100%"
   />
@@ -8,18 +8,23 @@
 
 <div align="center">
 
-### Hi, I'm `nandhakumar19052005-ops` 👋
+### Hello, I'm Nandhakumar 👋
 
-I enjoy building useful web projects and learning new technologies through hands-on work.
+I build practical web projects and explore modern frontend technologies by creating real things.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/nandhakumar19052005-ops)
-[![Repositories](https://img.shields.io/badge/Explore-My_Projects-6C63FF?style=for-the-badge&logo=github)](https://github.com/nandhakumar19052005-ops?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GITHUB-PROFILE-D9B48A?style=for-the-badge&logo=github&logoColor=171214)](https://github.com/nandhakumar19052005-ops)
+[![Projects](https://img.shields.io/badge/EXPLORE-PROJECTS-77263B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nandhakumar19052005-ops?tab=repositories)
+[![Profile views](https://komarev.com/ghpvc/?username=nandhakumar19052005-ops&style=for-the-badge&color=77263B&label=PROFILE+VIEWS)](https://github.com/nandhakumar19052005-ops)
 
 </div>
 
 ---
 
-## 🧰 Technologies
+## About
+
+I enjoy turning ideas into useful web experiences. My projects include a tea storefront and an invoice/bill-printing app, and I keep learning by building and improving.
+
+## 🧰 Technologies & Tools
 
 <div align="center">
 
@@ -36,21 +41,32 @@ I enjoy building useful web projects and learning new technologies through hands
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Links |
-| --- | --- | --- |
-| **Konsgi Tea** | A tea storefront web project built with a modern TypeScript and React stack. | [Live site](https://konsgi-tea.vercel.app) · [Source](https://github.com/nandhakumar19052005-ops/konsgi-tea) |
-| **Bill Print** | An invoice and bill-printing web app. | [Source](https://github.com/nandhakumar19052005-ops/bill-print) |
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🍵 Konsgi Tea</h3>
+      <p>A tea storefront built with a modern TypeScript and React stack.</p>
+      <a href="https://konsgi-tea.vercel.app">Live site</a> ·
+      <a href="https://github.com/nandhakumar19052005-ops/konsgi-tea">Source code</a>
+    </td>
+    <td width="50%">
+      <h3>🧾 Bill Print</h3>
+      <p>An invoice and bill-printing web app.</p>
+      <a href="https://github.com/nandhakumar19052005-ops/bill-print">Source code</a>
+    </td>
+  </tr>
+</table>
 
 ## 📊 GitHub Stats
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=nandhakumar19052005-ops&show_icons=true&hide_border=true&theme=tokyonight"
+    src="https://github-readme-stats.vercel.app/api?username=nandhakumar19052005-ops&show_icons=true&hide_border=true&bg_color=120A0A&title_color=D9B48A&text_color=FFF1DF&icon_color=C56870"
     alt="Nandhakumar's GitHub stats"
     height="165"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandhakumar19052005-ops&layout=compact&hide_border=true&theme=tokyonight"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandhakumar19052005-ops&layout=compact&hide_border=true&bg_color=120A0A&title_color=D9B48A&text_color=FFF1DF"
     alt="Most used languages"
     height="165"
   />
@@ -59,5 +75,5 @@ I enjoy building useful web projects and learning new technologies through hands
 ---
 
 <div align="center">
-  Thanks for stopping by! Feel free to explore my repositories. ✨
+  Thanks for stopping by — feel free to explore my projects. ✨
 </div>
